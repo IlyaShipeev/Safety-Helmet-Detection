@@ -1,0 +1,4 @@
+{
+  "experiment": "colab_resnet50_800_B4",
+  "criterion": "validation mAP50:95"
+}

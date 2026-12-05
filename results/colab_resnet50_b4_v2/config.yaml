@@ -1,0 +1,17 @@
+amp: true
+augment: false
+batch_size: 4
+cache: true
+epochs: 20
+image_size: 480
+lr: 0.001
+lr_step: 8
+manifest_sha256: 5519efdf48293ba5edf3d9cdae4f310ec7f979ab52d4f0511d0c937b745651ec
+max_size: 640
+model: fasterrcnn_resnet50_fpn
+name: colab_resnet50_b4_v2
+patience: 5
+seed: 42
+strategy: partial
+threads: 2
+workers: 2

@@ -1,0 +1,15 @@
+amp: true
+augment: false
+batch_size: 1
+epochs: 20
+image_size: 480
+lr: 0.001
+lr_step: 8
+max_size: 640
+model: ssd300_vgg16
+name: ssd
+patience: 5
+seed: 42
+strategy: partial
+threads: 4
+workers: 0

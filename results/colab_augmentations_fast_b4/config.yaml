@@ -1,0 +1,17 @@
+amp: true
+augment: true
+batch_size: 4
+cache: true
+epochs: 20
+image_size: 480
+lr: 0.001
+lr_step: 8
+max_size: 640
+model: fasterrcnn_mobilenet_v3_large_fpn
+name: colab_augmentations_fast_b4
+patience: 5
+seed: 42
+source_checkpoint: /content/drive/MyDrive/Safety/experiments/colab_augmentations/last.pt
+strategy: partial
+threads: 4
+workers: 2

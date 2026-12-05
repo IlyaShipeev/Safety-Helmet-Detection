@@ -1,0 +1,15 @@
+name: augmentations
+model: fasterrcnn_mobilenet_v3_large_fpn
+seed: 42
+epochs: 20
+batch_size: 1
+workers: 0
+threads: 4
+lr: 0.001
+lr_step: 8
+patience: 5
+image_size: 480
+max_size: 640
+amp: true
+augment: true
+strategy: partial
